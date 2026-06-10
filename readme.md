@@ -37,3 +37,13 @@ jsx = javscript with XML: gives the brain to the html code extension of the file
 import = to allow the package the properties to be used inside the file alaways import the packages,media,icons before using them in the code.
 
 
+tailwindCSS = to style the react vite web pages we could use the raw CSS but also some other packages like tailwindCSS,materialUI, moduleCSS
+
+
+installation: go to their site and click on the installation guide with the vite and u may find all the neccessayry commands we need to configure the tailwindcss with our the react and follow the steps shown there
+
+
+
+passing properties/props
+
+create a folder called "components" and make a file of your component like "Navbar" the first letter must be in capital 
